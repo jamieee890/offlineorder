@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="446" viewBox="0 0 1000 446" font-family="Microsoft JhengHei,PingFang TC,Noto Sans CJK TC,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="500.0" y="30" text-anchor="middle" font-size="20" font-weight="bold">企業資訊問答系統 專題甘特圖（2026/10/01 ～ 12/21）</text>
+<rect x="10" y="70" width="980" height="34" fill="#f5f7fa"/>
+<rect x="10" y="138" width="980" height="34" fill="#f5f7fa"/>
+<rect x="10" y="206" width="980" height="34" fill="#f5f7fa"/>
+<rect x="10" y="274" width="980" height="34" fill="#f5f7fa"/>
+<rect x="10" y="342" width="980" height="34" fill="#f5f7fa"/>
+<line x1="250.0" y1="65" x2="250.0" y2="376" stroke="#ddd"/>
+<text x="250.0" y="394" text-anchor="middle" font-size="12" fill="#555">10/01</text>
+<line x1="312.3" y1="65" x2="312.3" y2="376" stroke="#ddd"/>
+<text x="312.3" y="394" text-anchor="middle" font-size="12" fill="#555">10/08</text>
+<line x1="374.6" y1="65" x2="374.6" y2="376" stroke="#ddd"/>
+<text x="374.6" y="394" text-anchor="middle" font-size="12" fill="#555">10/15</text>
+<line x1="437.0" y1="65" x2="437.0" y2="376" stroke="#ddd"/>
+<text x="437.0" y="394" text-anchor="middle" font-size="12" fill="#555">10/22</text>
+<line x1="499.3" y1="65" x2="499.3" y2="376" stroke="#ddd"/>
+<text x="499.3" y="394" text-anchor="middle" font-size="12" fill="#555">10/29</text>
+<line x1="561.6" y1="65" x2="561.6" y2="376" stroke="#ddd"/>
+<text x="561.6" y="394" text-anchor="middle" font-size="12" fill="#555">11/05</text>
+<line x1="623.9" y1="65" x2="623.9" y2="376" stroke="#ddd"/>
+<text x="623.9" y="394" text-anchor="middle" font-size="12" fill="#555">11/12</text>
+<line x1="686.2" y1="65" x2="686.2" y2="376" stroke="#ddd"/>
+<text x="686.2" y="394" text-anchor="middle" font-size="12" fill="#555">11/19</text>
+<line x1="748.5" y1="65" x2="748.5" y2="376" stroke="#ddd"/>
+<text x="748.5" y="394" text-anchor="middle" font-size="12" fill="#555">11/26</text>
+<line x1="810.9" y1="65" x2="810.9" y2="376" stroke="#ddd"/>
+<text x="810.9" y="394" text-anchor="middle" font-size="12" fill="#555">12/03</text>
+<line x1="873.2" y1="65" x2="873.2" y2="376" stroke="#ddd"/>
+<text x="873.2" y="394" text-anchor="middle" font-size="12" fill="#555">12/10</text>
+<line x1="935.5" y1="65" x2="935.5" y2="376" stroke="#ddd"/>
+<text x="935.5" y="394" text-anchor="middle" font-size="12" fill="#555">12/17</text>
+<text x="20" y="92" font-size="14" fill="#222">A 需求分析與題目確定</text>
+<rect x="250.0" y="77" width="62.3" height="20" rx="4" fill="#bbdefb" stroke="#c62828" stroke-width="2"/>
+<text x="20" y="126" font-size="14" fill="#222">B 系統架構決策</text>
+<rect x="312.3" y="111" width="89.0" height="20" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1.2"/>
+<text x="20" y="160" font-size="14" fill="#222">C 本機環境建置</text>
+<rect x="312.3" y="145" width="124.6" height="20" rx="4" fill="#bbdefb" stroke="#c62828" stroke-width="2"/>
+<text x="20" y="194" font-size="14" fill="#222">D 問答流程開發</text>
+<rect x="437.0" y="179" width="195.9" height="20" rx="4" fill="#bbdefb" stroke="#c62828" stroke-width="2"/>
+<text x="20" y="228" font-size="14" fill="#222">E 模擬企業資料準備</text>
+<rect x="615.0" y="213" width="17.8" height="20" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1.2"/>
+<text x="20" y="262" font-size="14" fill="#222">F 資料大綱修正</text>
+<rect x="632.8" y="247" width="89.0" height="20" rx="4" fill="#bbdefb" stroke="#c62828" stroke-width="2"/>
+<text x="20" y="296" font-size="14" fill="#222">G 比較測試與結果分析</text>
+<rect x="721.8" y="281" width="62.3" height="20" rx="4" fill="#bbdefb" stroke="#c62828" stroke-width="2"/>
+<text x="20" y="330" font-size="14" fill="#222">H 輕量模型測試</text>
+<rect x="784.1" y="315" width="133.5" height="20" rx="4" fill="#ffcdd2" stroke="#c62828" stroke-width="2"/>
+<text x="20" y="364" font-size="14" fill="#222">I 文件整理與成果繳交</text>
+<rect x="917.7" y="349" width="62.3" height="20" rx="4" fill="#ffcdd2" stroke="#c62828" stroke-width="2"/>
+<line x1="784.1" y1="58" x2="784.1" y2="376" stroke="#c62828" stroke-width="2" stroke-dasharray="5,3"/><text x="784.1" y="54" text-anchor="middle" font-size="12" fill="#c62828">目前進度 11/29</text>
+<rect x="250" y="413" width="26" height="14" rx="3" fill="#bbdefb" stroke="#1565c0"/><text x="282" y="424" font-size="13">已完成</text>
+<rect x="350" y="413" width="26" height="14" rx="3" fill="#ffcdd2" stroke="#c62828"/><text x="382" y="424" font-size="13">未完成</text>
+<rect x="450" y="413" width="26" height="14" rx="3" fill="#fff" stroke="#c62828" stroke-width="2"/><text x="482" y="424" font-size="13">紅框：要徑上的工作</text>
+</svg>
