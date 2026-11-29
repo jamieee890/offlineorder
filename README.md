@@ -12,10 +12,10 @@
 
 | 職位 | 姓名 | 學號 |
 |---|---|---|
-| 組長 |  |  |
-| 組員 |  |  |
-| 組員 |  |  |
-| 組員 |  |  |
+| 組長 | 吳沛樺 | C113118109 |
+| 組員 | 陳昱良 | C113118112 |
+| 組員 | 傅勻貞 | C113118103 |
+| 組員 | 鍾宇翔 | C113118116 |
 
 ### 專題題目
 
@@ -58,12 +58,12 @@
 
 ### 個別組員任務
 
-| 組員 | 負責任務 |
-|---|---|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| 組員 | 學號 | 負責任務 |
+|---|---|---|
+| 吳沛樺（組長） | C113118109 | 資料處理 |
+| 陳昱良 | C113118112 | 架構決策 |
+| 傅勻貞 | C113118103 | 流程開發 |
+| 鍾宇翔 | C113118116 | 系統建構 |
 
 ### 工作項目
 
@@ -81,30 +81,7 @@
 
 ### 專題甘特圖
 
-```mermaid
-gantt
-    title 企業資訊問答系統 專題甘特圖（2026/10/01 ～ 12/21）
-    dateFormat  YYYY-MM-DD
-    axisFormat  %m/%d
-    tickInterval 1week
-    todayMarker stroke-width:3px,stroke:#d33,opacity:0.8
-
-    section 規劃
-    A 需求分析與題目確定        :done,    A, 2026-10-01, 7d
-    B 系統架構決策              :done,    B, after A, 10d
-    section 環境與開發
-    C 本機環境建置              :done, crit, C, after A, 14d
-    D 問答流程開發              :done, crit, D, after C, 22d
-    E 模擬企業資料準備（ABC鋼鐵貿易公司） :done, E, 2026-11-11, 2d
-    section 改進與測試
-    F 資料大綱修正              :done, crit, F, after D, 10d
-    G 比較測試與結果分析        :done, crit, G, after F, 7d
-    H 輕量模型測試              :crit,    H, after G, 15d
-    section 收尾
-    I 文件整理與成果繳交        :crit,    I, after H, 7d
-```
-
-> 灰色：已完成；紅框或紅色：要徑上的工作。
+![甘特圖](images/gantt.svg)
 
 ### PERT/CPM 圖
 
@@ -122,8 +99,10 @@ flowchart LR
     G["G 比較測試與結果分析<br/>工期 7｜ES 53 / EF 60<br/>LS 53 / LF 60｜寬裕 0"] --> H
     H["H 輕量模型測試<br/>工期 15｜ES 60 / EF 75<br/>LS 60 / LF 75｜寬裕 0"] --> I
     I["I 文件整理與成果繳交<br/>工期 7｜ES 75 / EF 82<br/>LS 75 / LF 82｜寬裕 0"] --> T((結束))
-    classDef crit fill:#ffebee,stroke:#c62828,stroke-width:3px
-    classDef normal fill:#eceff1,stroke:#455a64,stroke-width:1px
+    classDef crit fill:#ffebee,stroke:#c62828,stroke-width:3px,color:#000
+    classDef normal fill:#eceff1,stroke:#455a64,stroke-width:1px,color:#000
+    classDef se fill:#e8f5e9,stroke:#2e7d32,color:#000
+    class S,T se
     class A,C,D,F,G,H,I crit
     class B,E normal
     linkStyle 0,2,5,6,8,9,10,11 stroke:#c62828,stroke-width:3px
